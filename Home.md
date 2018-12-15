@@ -3,9 +3,10 @@ Welcome to the openvpn-setup wiki!
 Po obnoveni vm-ky zo snapshotu dostanem novu ip ktoru treba updatnut v klient.ovpn
 
 pouzita doku:
-https://linuxconfig.org/how-to-setup-a-vpn-with-openvpn-on-debian-9-stretch-linux#h8-openvpn-client
-https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server
-https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-debian-9
+
+ [https://linuxconfig.org/how-to-setup-a-vpn-with-openvpn-on-debian-9-stretch-linux#h8-openvpn-client](https://linuxconfig.org/how-to-setup-a-vpn-with-openvpn-on-debian-9-stretch-linux#h8-openvpn-client)
+ [https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)
+ [https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-debian-9](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-debian-9)
 
 # instalacia ovpn:
 ### 1. vytvorenie certifikacnej autority a klucov:
