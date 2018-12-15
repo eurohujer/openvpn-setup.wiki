@@ -10,6 +10,10 @@ pouzita doku:
 
  [https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-debian-9](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-openvpn-server-on-debian-9)
 
+[https://wiki.debian.org/OpenVPN#Installation](https://wiki.debian.org/OpenVPN#Installation)
+
+[https://openvpn.net/community-resources/how-to/](https://openvpn.net/community-resources/how-to/)
+
 # instalacia ovpn:
 ### 1. vytvorenie certifikacnej autority a klucov:
 
